@@ -1,4 +1,4 @@
-#  Weather Temperature Forecasting  
+ #  Weather Temperature Forecasting  
 ### Predicting Mean Daily Temperature Using Machine Learning
 
 ---
@@ -41,16 +41,19 @@ The goal is to evaluate how well each model can predict future temperature value
 
 ##  Project Structure
 
+│
 ├── data/
-│ └── weather.csv
+│   └── weather.csv
 ├── notebooks/
-│ └── model_training.ipynb
+│   └── model_training.ipynb
 ├── src/
-│ ├── preprocessing.py
-│ ├── modeling.py
-│ └── visualization.py
+│   ├── preprocessing.py
+│   ├── modeling.py
+│   └── visualization.py
 └── README.md
 
+
+---
 
 ## Conclusion
 
